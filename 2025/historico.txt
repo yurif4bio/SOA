@@ -1,0 +1,68 @@
+    1  pwd
+    2  mkdir 2025
+    3  ls
+    4  mkdir -v 2025
+    5  cd 2025
+    6  ls
+    7  mkdir 01
+    8  mkdir 02
+    9  mkdir 03
+   10  mkdir 04
+   11  mkdir 05
+   12  mkdir 06
+   13  mkdir 07
+   14  mkdir 08
+   15  mkdir 09
+   16  mkdir 10
+   17  mkdir 12
+   18  mkdir 11
+   19  ls
+   20  ls
+   21  cd 01
+   22  ls
+   23  mkdir seg
+   24  mkdir ter
+   25  mkdir qua
+   26  mkdir qui
+   27  mkdir sex
+   28  mkdir sab
+   29  ls
+   30  rm qua qui sab seg sex ter
+   31  rm qua
+   32  rmdir *
+   33  ls
+   34  cd ..
+   35  ls
+   36  rmdir *
+   37  ls
+   38  mkdir -p -v {01..12}/{01..31}
+   39  ls
+   40  cd 01
+   41  ls
+   42  cd ..
+   43  ls
+   44  ls
+   45  echo priviet
+   46  ls
+   47  echo PRIVIET
+   48  ls
+   49  ls 01
+   50  rmdir.exe -v {04,06,09,22}/31
+   51  rmdir.exe -v 02/{29..31}
+   52  ls
+   53  cd Desktop/
+   54  touch calendario.sh
+   55  code calendario.sh
+   56  ls
+   57  rmdir * 2025
+   58  rmdir 2025
+   59  rmdir -f 2025
+   60  rmdir --help
+   61  rmdir -p 2025
+   62  ls
+   63  cd..
+   64  cd ..
+   65  ls
+   66  cd 2025
+   67  history
+   68  history > historico.txt
